@@ -25,7 +25,7 @@ class BankAccount:
     def withdraw(self, amount: float) -> bool:
         """Subtract amount from balance if 0 < amount <= balance and return True; otherwise return False."""
         # TODO (Commit 3): Implement withdraw
-        if 0 < amount <= balance:
+        if 0 < amount <= self.balance:
             self.balance -= amount
             return True
         return False
